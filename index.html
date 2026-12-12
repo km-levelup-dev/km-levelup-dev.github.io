@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KM · AI Level UP · Портфолио</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="projects.js"></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home" aria-label="В начало">КМ</a>
+<a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#path">Мой путь</a>
+<button id="themeBtn" aria-label="Переключить тему">◐</button></nav></header>
+<main id="home" class="wrap">
+<section class="hero">
+<div><small>ПОРТФОЛИО &nbsp; / &nbsp; 2026</small>
+<h1>KM · AI<br><span>Level UP</span></h1>
+<p>Начинающий веб-разработчик. Делаю сайты, игры и приложения на JavaScript и Python.</p>
+<div class="actions"><a class="btn" href="#projects">Мои проекты ↓</a><button id="console">&gt;_ Терминал</button></div></div>
+<svg viewBox="0 0 480 390" role="img" aria-label="Аватар KM, пиксельный компьютер с улыбкой">
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.5" fill="currentColor" opacity=".22"/></pattern></defs>
+<rect width="480" height="390" fill="url(#dots)"/>
+<g stroke="#0c1742" stroke-width="5" stroke-linejoin="round">
+<path fill="#2851ff" d="M75 310l236-16 120 33-220 48-168-36z"/>
+<path fill="#95adff" d="M109 63l84-34 195 31v201l-84 34z"/>
+<path fill="#365dff" d="M304 89l84-29v201l-84 34z"/>
+<path fill="#edf1ff" d="M108 63l196 26v206l-196-31z"/>
+<path fill="#102457" d="M127 86l157 21v134l-157-23z"/>
+<path fill="#345cff" d="M139 99l133 18v110l-133-19z"/>
+<path stroke="#baff70" stroke-width="12" d="M176 130v22m56-15v22m-64 8v11l12 2v10l44 6v-10l13 2v-11"/>
+<path d="M328 122l42-14m-42 28 42-14m-42 28 42-14M211 259l66 10"/>
+<circle cx="146" cy="243" r="6" fill="#baff70"/>
+<path fill="#9eb4ff" d="M66 303l211 31v21L66 324zM277 334l56-27v21l-56 27z"/>
+<path fill="#f3f5ff" d="M66 303l55-26 212 30-56 27z"/>
+<path d="M113 299l165 24m-144-34 165 24" stroke-dasharray="14 5" stroke-width="7"/>
+<path fill="#baff70" d="M71 125l8 24 24 8-24 8-8 24-8-24-24-8 24-8zM414 208l5 17 17 5-17 5-5 17-5-17-17-5 17-5z"/>
+</g></svg></section>
+<section id="projects"><small>01 / ПРАКТИКА</small><h2>Мои проекты</h2>
+<div id="filters" class="actions"></div><div id="grid"></div></section>
+<section id="about"><small>02 / ОБО МНЕ</small><h2>Что я изучаю</h2>
+<p>Учусь в колледже и прохожу курс AI Level UP. Мне интересно, как связать разные приложения. Например, как отметить привычку в Telegram и сразу увидеть результат на сайте.</p>
+<h3>Мои навыки</h3><p>HTML и CSS для вёрстки, JavaScript и Canvas для игр, Google Apps Script для бота. На Python работаю с JSON, запросами к API и интерфейсами Streamlit.</p></section>
+<section id="path"><small>03 / МОЙ ПУТЬ</small><h2>От страницы до сервиса</h2>
+<p>В первом проекте я поменял цвета и поставил инициалы вместо фотографии. В «Змейке» научился обрабатывать нажатия клавиш. Потом сделал трекер, который помнит отметки после перезагрузки. В следующих двух работах подключил Telegram и внешний каталог фильмов.</p>
+<h3>Что дальше</h3><p>Хочу добавить в MovieMatch список «Посмотреть позже», а затем сделать так, чтобы он открывался и на телефоне, и на компьютере.</p></section>
+<footer><a href="https://github.com/km-levelup-dev">GitHub ↗</a> 2026 <a href="#home">Наверх ↑</a></footer>
+</main>
+<dialog id="detail"><button class="close" aria-label="Закрыть">×</button><article></article></dialog>
+<dialog id="terminal"><button class="close" aria-label="Закрыть">×</button><h3>КМ / Терминал</h3>
+<pre aria-live="polite"></pre><form><label>&gt; <input autocomplete="off" aria-label="Команда" autofocus></label></form></dialog>
+</body></html>

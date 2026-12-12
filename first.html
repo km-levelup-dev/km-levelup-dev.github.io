@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KM · AI Level UP</title>
+<style>
+:root {
+--bg: #0c0c0c;
+--card: #141414;
+--text: #e8e8e8;
+--muted: #555;
+--accent: #3b82f6;
+--border: #222;
+}
+[data-theme="light"] {
+--bg: #f5f5f5;
+--card: #fff;
+--text: #111;
+--muted: #666;
+--border: #ddd;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+font-family: system-ui, -apple-system, sans-serif;
+background: var(--bg);
+color: var(--text);
+line-height: 1.6;
+transition: background 0.3s, color 0.3s;
+}
+.container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+header {
+position: fixed; top: 0; left: 0; right: 0;
+background: rgba(12,12,12,0.9); backdrop-filter: blur(10px);
+border-bottom: 1px solid var(--border); z-index: 100;
+}
+[data-theme="light"] header { background: rgba(245,245,245,0.9); }
+nav {
+display: flex; justify-content: space-between; align-items: center;
+height: 56px;
+}
+nav a { color: var(--muted); text-decoration: none; font-size: 0.85rem; margin-left: 20px; transition: color 0.2s; }
+nav a:hover { color: var(--accent); }
+.theme-btn {
+background: none; border: 1px solid var(--border); color: var(--text);
+padding: 6px 12px; border-radius: 8px; cursor: pointer; font-size: 0.85rem;
+}
+.theme-btn:hover { border-color: var(--accent); }
+.hero {
+min-height: 100vh; display: flex; align-items: center; justify-content: center;
+text-align: center; padding-top: 56px;
+}
+.avatar {
+width: 160px; height: 160px; border-radius: 50%;
+background: linear-gradient(135deg, #667eea, #764ba2);
+display: flex; align-items: center; justify-content: center;
+font-size: 3.5rem; font-weight: 700; color: #fff;
+margin: 0 auto 24px; user-select: none;
+transition: transform 0.3s;
+}
+.avatar:hover { transform: scale(1.05); }
+h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 8px; }
+.tagline { color: var(--accent); font-weight: 500; margin-bottom: 16px; }
+.bio { color: var(--muted); max-width: 480px; margin: 0 auto 28px; font-size: 0.95rem; }
+.btn {
+display: inline-block; padding: 12px 28px; background: var(--accent);
+color: #fff; text-decoration: none; border-radius: 10px; font-weight: 500;
+transition: opacity 0.2s;
+}
+.btn:hover { opacity: 0.85; }
+section { padding: 80px 0; }
+.section-title { font-size: 1.5rem; font-weight: 600; margin-bottom: 32px; text-align: center; }
+.cards {
+display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;
+}
+.card {
+background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+padding: 24px; transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+.card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.card p { color: var(--muted); font-size: 0.875rem; }
+.project-img {
+height: 140px; background: linear-gradient(135deg, #1a1a2e, #16213e);
+border-radius: 8px; margin-bottom: 16px; display: flex; align-items: center; justify-content: center;
+font-size: 2rem;
+}
+[data-theme="light"] .project-img { background: linear-gradient(135deg, #e0e7ff, #dbeafe); }
+footer { text-align: center; padding: 40px 20px; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
+@media (max-width: 600px) {
+h1 { font-size: 1.75rem; }
+.avatar { width: 120px; height: 120px; font-size: 2.5rem; }
+nav a { display: none; }
+}
+</style>
+</head>
+<body>
+<header>
+<nav class="container">
+<span style="font-weight:700;">KM</span>
+<div>
+<a href="#about">Обо мне</a>
+<a href="#skills">Навыки</a>
+<a href="#projects">Проекты</a>
+<button class="theme-btn" id="themeBtn">Тема</button>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<div class="avatar">КМ</div>
+<h1>KM · AI Level UP</h1>
+<p class="tagline">Начинающий AI-разработчик</p>
+<p class="bio">
+Интересуюсь программированием, нейросетями и веб-разработкой.
+Хочу создавать полезные цифровые продукты.
+</p>
+<a href="#projects" class="btn">Мои проекты</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">Обо мне</h2>
+<div class="cards">
+<div class="card">
+<h3>Образование</h3>
+<p>Учусь в колледже и самостоятельно изучаю программирование и data science.</p>
+</div>
+<div class="card">
+<h3>Интересы</h3>
+<p>ИИ, веб-разработка, автоматизация процессов, open-source.</p>
+</div>
+<div class="card">
+<h3>Цель</h3>
+<p>Становаться fullstack-разработчиком и запустить свой продукт.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="skills" style="background:var(--card);">
+<div class="container">
+<h2 class="section-title">Чему хочу научиться</h2>
+<div class="cards">
+<div class="card"><h3>AI-приложения</h3><p>Чат-боты, генеративные модели, системы рекомендаций.</p></div>
+<div class="card"><h3>Мобильные приложения</h3><p>Кроссплатформенная разработка на Flutter и React Native.</p></div>
+<div class="card"><h3>Веб-сервисы</h3><p>Современные адаптивные сайты с интерактивным UI.</p></div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Мои проекты</h2>
+<div class="cards" style="max-width:400px;margin:0 auto;">
+<div class="card" style="text-align:center;">
+<div class="project-img"></div>
+<h3>Мой первый сайт</h3>
+<p>Персональный сайт-портфолио с тёмной темой и адаптивным дизайном.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<footer>
+<p>2026 KM · AI Level UP</p>
+</footer>
+
+<script>
+const btn = document.getElementById('themeBtn');
+const html = document.documentElement;
+btn.addEventListener('click', () => {
+const t = html.getAttribute('data-theme') === 'light' ? '' : 'light';
+html.setAttribute('data-theme', t);
+localStorage.setItem('theme', t);
+});
+const saved = localStorage.getItem('theme');
+if (saved) html.setAttribute('data-theme', saved);
+</script>
+</body>
+</html>
