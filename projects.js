@@ -16,8 +16,8 @@ const projects = [
    story:'Создал бота в BotFather и проверил синхронизацию на привычке «Английский». Научился связывать команды с записями в таблице. В архиве лежат код и инструкция для запуска со своими ключами.',
    url:'telegram.zip', action:'Код бота ↓'},
   {id:'movies', name:'MovieMatch', tech:'Python · Streamlit · REST API · JSON',
-   intro:'Приложение подбирает до трёх фильмов на вечер. В каталоге Studio Ghibli можно выбрать длительность, год и оценку без регистрации.',
-   story:'Разобрался, как получать карточки из JSON. В подбор добавил фильтр по времени и сортировку. Для TMDB нужен личный ключ, поэтому на видео показан запрос к Studio Ghibli API.',
+   intro:'MovieMatch подбирает до трёх фильмов из TMDB по настроению, компании и рейтингу. Можно указать, сколько времени есть на просмотр.',
+   story:'Разобрался, как получать карточки из JSON. В подбор добавил фильтр по времени и сортировку. На видео показан запрос к TMDB. В приложении также есть каталог Studio Ghibli без ключа.',
    url:'https://github.com/km-levelup-dev/05-moviematch', action:'Код на GitHub ↗'}
 ];
 
@@ -31,7 +31,7 @@ $('#themeBtn').onclick = () => {
 
 function showDetails(p) {
   $('#detail article').innerHTML = '<h3>'+p.name+'</h3>' +
-    (p.id === 'movies' ? '<video controls src="demo.mp4"></video>' : '<img src="'+p.id+'.png" alt="'+p.name+'">') +
+    (p.id === 'movies' ? '<video controls playsinline poster="movies.png" src="demo.mp4"></video>' : '<img src="'+p.id+'.png" alt="'+p.name+'">') +
     '<p>'+p.story+'</p><a class="btn" href="'+p.url+'">'+p.action+'</a>';
   $('#detail').showModal();
 }
